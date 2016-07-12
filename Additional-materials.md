@@ -9,5 +9,4 @@
 	<li><a title="Inc testing" href="http://blog.incframework.com/inc-testing/">Unit Test</a> and <a title="Command and query test scenario" href="http://blog.incframework.com/command-test-scenario/">Unit test scenario</a></li>
 </ol>
 
-* [Site](www.incframework.com)
 * [Blog](http://blog.incframework.com/)
