@@ -8,3 +8,6 @@
 	<li><a title="Extensions" href="http://blog.incframework.com/extensions/">Extensions</a>- help with writing extensions to  comply the <a title="Wiki: DRY" href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself"><strong>D</strong>on't<strong>R</strong>epeat<strong>Y</strong>ourself</a> principle</li>
 	<li><a title="Inc testing" href="http://blog.incframework.com/inc-testing/">Unit Test</a> and <a title="Command and query test scenario" href="http://blog.incframework.com/command-test-scenario/">Unit test scenario</a></li>
 </ol>
+
+* [Site](www.incframework.com)
+* [Blog](http://blog.incframework.com/)
