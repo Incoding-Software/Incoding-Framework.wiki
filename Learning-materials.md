@@ -1,4 +1,7 @@
 <ol>
+<li>
+<a title="Get strated" href="https://github.com/IncodingSoftware/get-started/wiki">CQRS </a>
+</li>
 	<li><a title="Cqrs vs N-layer" href="http://blog.incframework.com/cqrs-vs-n-layer/">CQRS </a> and <a title="CQRS advanced course" href="http://blog.incframework.com/cqrs-advanced-course/">CQRS </a>(advanced course) , <a title="Repository" href="http://blog.incframework.com/repository/">Repository </a>- back end architecture</li>
 	<li><a title="Blog: MVD" href="http://blog.incframework.com/ru/model-view-dispatcher/">MVD</a> -a description of a Model View Dispatcher pattern</li>
 	<li><a title="IML TODO" href="http://blog.incframework.com/iml-todo/">IML </a>(TODO), <a title="AngularJs vs IML" href="http://blog.incframework.com/angularjs-vs-iml/">IML vs Angular</a> , <a title="Jquery vs IML" href="http://blog.incframework.com/jqyery-style-vs-iml-style/">Iml vs Jquery</a> , <a title="Ajax.ActionLink vs IML" href="http://blog.incframework.com/ajax-actionlink-vs-iml/">Iml vs ASP.NET Ajax</a> - incoding meta language</li>
